@@ -263,7 +263,4 @@ Throughout this project I gained practical experience in:
 
 ### Siddharth Gupta
 
-B.Tech CSE (AI & ML)
-Bennett University
-
 ---
